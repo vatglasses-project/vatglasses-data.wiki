@@ -1,4 +1,3 @@
-# My menu
 * [Home][home]
 * [Data Sets][sets]
 * [Page Assignments][pages]
