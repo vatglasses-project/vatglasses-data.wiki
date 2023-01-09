@@ -1,4 +1,4 @@
-### Pages
+## Pages
 - Central Europe (https://vatglasses.uk/centraleurope)
   - `germany` - Germany (ED** and ET**)
   - `austria` - Austria (LO**)
@@ -14,7 +14,7 @@
   - `ireland` - Ireland (EI**)
   - `gibraltar` - Gibraltar (LX**).
 
-### Redirects
+## Redirects
 - Central Europe (https://vatglasses.uk/centraleurope)
   - https://vatglasses.uk/germany
   - https://vatglasses.uk/austria
@@ -23,7 +23,7 @@
   - https://vatglasses.uk/uk
   - https://vatglasses.uk/ireland
 
-### Changes
+## Changes
 Data sets are the smallest unit of splitting supported by VATGlasses. A single data set can be displayed on multiple pages, but it cannot be divided between pages - the whole data set must be displayed and all pages it is assigned to. Such a division would require the data set to be split into multiple data sets across separate files.
 
 Page assignments and redirects are managed by the VATGlasses Team. If you'd like to suggest a change, please open an issue.
