@@ -42,3 +42,6 @@ Files should be formatted in accordance with the following schema:
   - `major` - _Optional_ String - ID of another `airports` entry, whose ownership order (above TWR) should be followed if this airport's ownership order is exhausted. Several airports can be chained into a hierarchy in this fashion.
   - `end` - _Optional_ Object of Objects (Key - String - Equivalent to `type` in `position` entries)
     - Each object may contain any number of key-value pairs, in the same format as `callsigns` entries. This allows the generic `callsigns` entries to be overriden for this airport without explicitly defining `positions` entries.
+
+
+Airport coordinates should be the same format as in the VATSpy files (https://github.com/vatsimnetwork/vatspy-data-project). Please be aware that copying coordinates directly from this repository will require you to add an attribution to each airport in your data file.
