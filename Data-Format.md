@@ -2,15 +2,22 @@ Data is stored in a JSON file. Generally, you should aim for one vACC per file. 
 
 Files should be formatted in accordance with the following schema:
 
-- `bounds` - _Optional_ Array of Arrays
+### Bounds
+Restricts the area within which flights will be displayed. Flights to be within the bounds of at least one data set on a page to be displayed on that page. If no bounds are defined, all flights will be displayed.
+
+`bounds` - _Optional_ Array of Arrays
   - Arrays of Decimals - Coordinate pairs (signed decimal degrees)
-- `airspace` - Array of Objects
+
+### Airspace
+List of all possible ATC sectors. Sectors will always be visible unless deactivated by a time or runway restriction. It is possible to make a sector invisible without removing it by assigning it to a non-existent runway, but this is not recommended except for testing purposes. Each ATC sector is formed of sub-sectors; these must be uniform blocks with consistent lateral boundaries at all levels. Sub-sectors can then be combined to create more complex shapes.
+
+`airspace` - Array of Objects
   - `id` - String - Name of ATC Sector
   - `group` - String - ID of sector's group in top-level `groups` array.
   - `docs` - _Optional_ Array of Strings - Part of an ongoing project, not to be used outside of the UK.
   - `fua` - _Optional_ Array of Objects - Date/Time restrictions on sector's availability. Not shown on the map outside of designated times.
   - `owner` - Array of Strings - ID of owning positions (in descending order of priority) in top-level `positions` array.
-  - `sectors` - Array of Objects - Uniform locks of airspace making up this ATC sector. Each element must have the same lateral boundaries at all altitudes.
+  - `sectors` - Array of Objects - Uniform blocks of airspace making up this ATC sector. Each element must have the same lateral boundaries at all altitudes.
     - `min` - _Optional_ Integer - Minimum altitude (inclusive) for this sector.
     - `max` - _Optional_ Integer - Maximum altitude (inclusive) for this sector.
     - `runways` _Optional_ Array of Objects - Required active runways for this sector (all must be true to display).
@@ -18,10 +25,18 @@ Files should be formatted in accordance with the following schema:
       - `runway` - String or Array of Strings - Valid runway configurations.
     - `points` - Array of Arrays
       - Arrays of coordinate pairs (`["-ddmmss", "-dddmmss"]`)
-- `groups` - Object of Objects (Key - String - used to reference group in `group` element of `airspace` entries.)
+
+### Groups
+Sectors must be assigned to exactly one group. Groups are used for the first line of the sector's information popup, and define colours for use in offline display.
+
+`groups` - Object of Objects (Key - String - used to reference group in `group` element of `airspace` entries.)
   - `name` - String - Display name of group.
   - `colour` - String - Colour of group in offline sector displays, must be a hex value in the format `"#rrggbb"`.
-- `positions` - Object of Objects (Key - String - used to reference position in `owner` element of `airspace` entries and `topdown` element of `airport` entries.)
+
+### Positions
+List of all assignable ATC positions. A position must be defined here before it can own any airspace or have top-down control over an airport. Airport positions (DEL, GND, TWR, APP, and DEP) do not need to be defined **unless they own airspace** - they automatically have top-down control over their own airport. If an airport position owns airspace or is included in the top-down control list for other airports, it must be defined here.
+
+`positions` - Object of Objects (Key - String - used to reference position in `owner` element of `airspace` entries and `topdown` element of `airport` entries.)
   - `colours` - _Optional_ Array of Objects - Colour of position's owned sectors in online sector displays. First valid element (starting at index 0) is used as display colour.
     - `online` - _Optional_ - Array of Strings - IDs of positions which must be online to use this colour configuration.
     - `hex` - String - Colour, must be a hex value in the format `"#rrggbb"`.
@@ -29,11 +44,19 @@ Files should be formatted in accordance with the following schema:
   - `type` - String - Suffix of logon callsign (text after the final `_`).
   - `frequency` - String - Exact frequency of position.
   - `callsign` - String - Voice callsign of position.
-- `callsigns` - Object of Objects (Key - String - Equivalent to `type` in `position` entries) - Used to generate generic callsigns for undefined aerodrome positions.
+
+### Callsigns
+Parameters to be used when auto-creating callsigns for undefined airport positions. This section allows freedom to differentiate between e.g. AFIS and ATC towers or Apron and Ground controllers, without defining them explicitly.
+
+`callsigns` - Object of Objects (Key - String - Equivalent to `type` in `position` entries) - Used to generate generic callsigns for undefined aerodrome positions.
   - Each object may contain any number of key-value pairs, with the format:
     - **Key** - String - Middle section of logon callsign (empty string matches logon callsigns without a middle section).
     - **Value** - String - Position voice callsign (paired with airport voice callsign).
-- `airports` - Object of Objects (Key - String - ICAO code of airport _and/or_ equivalent to `prefix` in `position` entries, as desired)
+
+### Airports
+List of all possible airports. An airport must be defined here before it can be displayed, control runway-dependent airspace, or auto-create ADC positions.
+
+`airports` - Object of Objects (Key - String - ICAO code of airport _and/or_ equivalent to `prefix` in `position` entries, as desired)
   - `callsign` - String - Airport voice callsign (paired with position voice callsigns in `callsigns` entries to generate generic callsigns where `positions` does not contain a valid entry.)
   - `coord` - _Optional_ Array of Decimals - Coordinate pairs (signed decimal degrees).
   - `runways` - _Optional_ Array of Strings - Possible runway configurations. Only define runways if this airport's runway configuration affects airspace structure.
