@@ -2,13 +2,13 @@ Data is stored in a JSON file. Generally, you should aim for one vACC per file. 
 
 Files should be formatted in accordance with the following schema:
 
-### Bounds
+## Bounds
 Restricts the area within which flights will be displayed. Flights to be within the bounds of at least one data set on a page to be displayed on that page. If no bounds are defined, all flights will be displayed.
 
 `bounds` - _Optional_ Array of Arrays
   - Arrays of Decimals - Coordinate pairs (signed decimal degrees)
 
-### Airspace
+## Airspace
 List of all possible ATC sectors. Sectors will always be visible unless deactivated by a time or runway restriction. It is possible to make a sector invisible without removing it by assigning it to a non-existent runway, but this is not recommended except for testing purposes. Each ATC sector is formed of sub-sectors; these must be uniform blocks with consistent lateral boundaries at all levels. Sub-sectors can then be combined to create more complex shapes.
 
 `airspace` - Array of Objects
@@ -26,14 +26,14 @@ List of all possible ATC sectors. Sectors will always be visible unless deactiva
     - `points` - Array of Arrays
       - Arrays of coordinate pairs (`["-ddmmss", "-dddmmss"]`)
 
-### Groups
+## Groups
 Sectors must be assigned to exactly one group. Groups are used for the first line of the sector's information popup, and define colours for use in offline display.
 
 `groups` - Object of Objects (Key - String - used to reference group in `group` element of `airspace` entries.)
   - `name` - String - Display name of group.
   - `colour` - String - Colour of group in offline sector displays, must be a hex value in the format `"#rrggbb"`.
 
-### Positions
+## Positions
 List of all assignable ATC positions. A position must be defined here before it can own any airspace or have top-down control over an airport. Airport positions (DEL, GND, TWR, APP, and DEP) do not need to be defined **unless they own airspace** - they automatically have top-down control over their own airport. If an airport position owns airspace or is included in the top-down control list for other airports, it must be defined here.
 
 `positions` - Object of Objects (Key - String - used to reference position in `owner` element of `airspace` entries and `topdown` element of `airport` entries.)
@@ -45,7 +45,7 @@ List of all assignable ATC positions. A position must be defined here before it 
   - `frequency` - String - Exact frequency of position.
   - `callsign` - String - Voice callsign of position.
 
-### Callsigns
+## Callsigns
 Parameters to be used when auto-creating callsigns for undefined airport positions. This section allows freedom to differentiate between e.g. AFIS and ATC towers or Apron and Ground controllers, without defining them explicitly.
 
 `callsigns` - Object of Objects (Key - String - Equivalent to `type` in `position` entries) - Used to generate generic callsigns for undefined aerodrome positions.
@@ -53,7 +53,7 @@ Parameters to be used when auto-creating callsigns for undefined airport positio
     - **Key** - String - Middle section of logon callsign (empty string matches logon callsigns without a middle section).
     - **Value** - String - Position voice callsign (paired with airport voice callsign).
 
-### Airports
+## Airports
 List of all possible airports. An airport must be defined here before it can be displayed, control runway-dependent airspace, or auto-create ADC positions.
 
 `airports` - Object of Objects (Key - String - ICAO code of airport _and/or_ equivalent to `prefix` in `position` entries, as desired)
