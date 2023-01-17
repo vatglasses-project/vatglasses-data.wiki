@@ -6,9 +6,10 @@ Every data set is contained within a separate file and the file structure is ide
 This repository contains only **open-source** data - not all FIRs contained on VATGlasses are open-source. The current open-source data sets are:
 
 ### Managed by Local Staff
+- Austria (LO**). _Pending Release_
 - Germany (ED** and ET**). https://vatglasses.uk/centraleurope (@jannikvogel)
-- Slovakia (LZ**). https://vatglasses.uk/centraleurope (@seelenkrieger)
 - Hong Kong (VH**, also contains Macau VM**). https://vatglasses.uk/hongkong (@Syntax505)
+- Slovakia (LZ**). https://vatglasses.uk/centraleurope (@seelenkrieger)
 
 ### Managed by the VATGlasses Team
 - Gibraltar (LX**). https://vatglasses.uk/ukireland
@@ -20,7 +21,8 @@ This repository contains only **open-source** data - not all FIRs contained on V
 ## Closed-Source Data
 Closed-source FIRs are managed by local VATSIM staff and are not open to public contributions. The current closed-sourced data sets are:
 
-- Austria (LO**). _Pending Release_
+- Czechia (LK**). _Pending Release_
+- Hungary (LH**). _Pending Release_
 - Moldova (LU**). _Pending Release_
 - Norway (EN**). https://vatglasses.uk/norway
 - Romania (LR**). _Pending Release_
