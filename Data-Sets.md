@@ -7,6 +7,7 @@ This repository contains only **open-source** data - not all FIRs contained on V
 
 ### Managed by Local Staff
 - Germany (ED** and ET**). https://vatglasses.uk/centraleurope (@jannikvogel)
+- Slovakia (LZ**). https://vatglasses.uk/centraleurope (@seelenkrieger)
 - Hong Kong (VH**, also contains Macau VM**). https://vatglasses.uk/hongkong (@Syntax505)
 
 ### Managed by the VATGlasses Team
@@ -23,5 +24,4 @@ Closed-source FIRs are managed by local VATSIM staff and are not open to public 
 - Moldova (LU**). _Pending Release_
 - Norway (EN**). https://vatglasses.uk/norway
 - Romania (LR**). _Pending Release_
-- Slovakia (LZ**). _Pending Release_
 - Spain (LE** and GC**). _Pending Release_
