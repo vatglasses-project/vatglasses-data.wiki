@@ -6,7 +6,7 @@ Every data set is contained within a separate file and the file structure is ide
 This repository contains only **open-source** data - not all FIRs contained on VATGlasses are open-source. The current open-source data sets are:
 
 ### Managed by Local Staff
-- Austria (LO**). _Pending Release_
+- Austria (LO**). https://vatglasses.uk/centraleurope (@seelenkrieger)
 - Germany (ED** and ET**). https://vatglasses.uk/centraleurope (@jannikvogel)
 - Hong Kong (VH**, also contains Macau VM**). https://vatglasses.uk/hongkong (@Syntax505)
 - Slovakia (LZ**). https://vatglasses.uk/centraleurope (@seelenkrieger)
