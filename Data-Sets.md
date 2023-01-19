@@ -15,6 +15,7 @@ This repository contains only **open-source** data - not all FIRs contained on V
 - Gibraltar (LX**). https://vatglasses.uk/ukireland
   - **N.B.** Gibraltar should remain separate from the UK set to allow it to be displayed on both the UK/Ireland and Iberia pages.
 - Ireland (EI**). https://vatglasses.uk/ukireland
+- Maastricht (EDYY) - Upper Sectors Only for Belgium and The Netherlands. https://vatglasses.uk/centraleurope
 - South Africa (FA**, also contains Lesotho FX**). https://vatglasses.uk/southafrica
 - United Kingdom (EG** and some overseas territories). https://vatglasses.uk/ukireland
 
