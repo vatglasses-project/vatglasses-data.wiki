@@ -1,6 +1,10 @@
 ## Pages
-- Central Europe (https://vatglasses.uk/centraleurope)
+- Europe (https://vatglasses.uk/centraleurope)
+  - `edyy-placeholder` - Maastricht (EDYY) Upper Sectors
   - `germany` - Germany (ED** and ET**)
+  - `uk` - UK (EG**, FH**, and SF**. Excludes EGGX)
+  - `ireland` - Ireland (EI**)
+  - `czechia` - Austria (LO**)
   - `austria` - Austria (LO**)
   - `slovakia` - Slovakia (LZ**).
 - Hong Kong (https://vatglasses.uk/hongkong)
@@ -15,13 +19,11 @@
   - `gibraltar` - Gibraltar (LX**).
 
 ## Redirects
-- Central Europe (https://vatglasses.uk/centraleurope)
+- Europe (https://vatglasses.uk/europe)
+  - https://vatglasses.uk/centraleurope
   - https://vatglasses.uk/germany
-  - https://vatglasses.uk/austria
-  - https://vatglasses.uk/slovakia
 - UK & Ireland (https://vatglasses.uk/ukireland)
-  - https://vatglasses.uk/uk
-  - https://vatglasses.uk/ireland
+  - https://vatglasses.uk/
 
 ## Changes
 Data sets are the smallest unit of splitting supported by VATGlasses. A single data set can be displayed on multiple pages, but it cannot be divided between pages - the whole data set must be displayed and all pages it is assigned to. Such a division would require the data set to be split into multiple data sets across separate files.
