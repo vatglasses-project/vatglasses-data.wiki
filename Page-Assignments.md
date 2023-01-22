@@ -4,7 +4,7 @@
   - `germany` - Germany (ED** and ET**)
   - `uk` - UK (EG**, FH**, and SF**. Excludes EGGX)
   - `ireland` - Ireland (EI**)
-  - `czechia` - Austria (LO**)
+  - `czechia` - Czech Republic (LK**)
   - `austria` - Austria (LO**)
   - `slovakia` - Slovakia (LZ**).
 - Hong Kong (https://vatglasses.uk/hongkong)
