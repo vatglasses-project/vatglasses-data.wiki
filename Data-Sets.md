@@ -3,27 +3,34 @@ VATGlasses is formed of lots of individual data sets. Each data set covers one (
 Every data set is contained within a separate file and the file structure is identical throughout. Some VATGlasses pages display multiple data sets at once and some data sets are displayed on multiple VATGlasses pages.
 
 ## Open-Source Data
-This repository contains only **open-source** data - not all FIRs contained on VATGlasses are open-source. The current open-source data sets are:
+This repository contains only **open-source** data. Not all FIRs contained on VATGlasses are open-source, but all open-source data sets welcome community contributions - please feel free to pull request a change if you notice an issue! The current open-source data sets are:
 
 ### Managed by Local Staff
 - Austria (LO**). https://vatglasses.uk/europe (@seelenkrieger)
-- Czechia (LK**). https://vatglasses.uk/europe (@seelenkrieger)
 - Germany (ED** and ET**). https://vatglasses.uk/centraleurope (@jannikvogel)
 - Hong Kong (VH**, also contains Macau VM**). https://vatglasses.uk/hongkong (@Syntax505)
-- Slovakia (LZ**). https://vatglasses.uk/europe (@seelenkrieger)
+
+These data sets each have a nominated vACC staff member, who is responsible for maintaining the set within this repository. The nominated staff member also has access to our test repository, so will be able to review any changes you propose.
+
+Please be aware that they are likely to receive periodic bulk updates when local sector files change, so some pull requests may be rejected by local staff.
 
 ### Managed by the VATGlasses Team
+- Czechia (LK**). https://vatglasses.uk/europe
 - Gibraltar (LX**). https://vatglasses.uk/ukireland
   - **N.B.** Gibraltar should remain separate from the UK set to allow it to be displayed on both the UK/Ireland and Iberia pages.
 - Ireland (EI**). https://vatglasses.uk/ukireland and https://vatglasses.uk/europe
 - Maastricht (EDYY). https://vatglasses.uk/europe
   - Upper Sectors Only for Belgium and The Netherlands. German Maastricht sectors are included in their data set.
+- Slovakia (LZ**). https://vatglasses.uk/europe
 - South Africa (FA**, also contains Lesotho FX**). https://vatglasses.uk/southafrica
 - United Kingdom (EG** and some overseas territories). https://vatglasses.uk/ukireland and https://vatglasses.uk/europe
 
-## Closed-Source Data
-Closed-source FIRs are managed by local VATSIM staff and are not open to public contributions. The current closed-sourced data sets are:
+These data sets rely entirely on community support to remain current. VATGlasses is maintained by only one person, so naturally some data may become outdated. If you notice an issue - please do pull request in the necessary changes!
 
+## Closed-Source Data
+Closed-source FIRs are managed solely by local VATSIM staff and are not open to public contributions. The current closed-sourced data sets are:
+
+- Belgium (EB**, also contains Luxembourg EL**). _Pending Release_
 - Hungary (LH**). _Pending Release_
 - Moldova (LU**). _Pending Release_
 - Norway (EN**). https://vatglasses.uk/norway
