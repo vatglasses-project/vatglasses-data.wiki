@@ -1,6 +1,7 @@
 ## Pages
 - Europe (https://vatglasses.uk/centraleurope)
-  - `edyy-placeholder` - Maastricht (EDYY) Upper Sectors
+  - `belux` - Belgium (EB**) and Luxembourg (EL**)
+  - `edyy-placeholder` - Maastricht (EDYY) Delta Sectors
   - `germany` - Germany (ED** and ET**)
   - `uk` - UK (EG**, FH**, and SF**. Excludes EGGX)
   - `ireland` - Ireland (EI**)
