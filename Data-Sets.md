@@ -33,8 +33,8 @@ Closed-source FIRs are managed solely by local VATSIM staff and are not open to 
 
 - Denmark (EK**, excludes EKVG). _Pending Release_
 - Hungary (LH**). _Pending Release_
-- Iceland (BI** and EKVG) and Greenland (BG**). _Pending Release_
+- Iceland (BI** and EKVG) and Greenland (BG**). https://vatglasses.uk/nordic
 - Moldova (LU**). _Pending Release_
-- Norway (EN**). https://vatglasses.uk/norway
+- Norway (EN**). https://vatglasses.uk/nordic
 - Romania (LR**). _Pending Release_
 - Spain (LE** and GC**). _Pending Release_
