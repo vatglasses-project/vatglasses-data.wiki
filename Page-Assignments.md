@@ -1,5 +1,7 @@
 ## Pages
-- Europe (https://vatglasses.uk/centraleurope)
+- Canaries (https://vatglasses.uk/canaries)
+  - `canaries` - Canary Islands (GC**)
+- Europe (https://vatglasses.uk/europe)
   - `iceland` - Iceland (BI**), Greenland (BG**), and the Faroe Islands (EK**)
   - `belux` - Belgium (EB**) and Luxembourg (EL**)
   - `edyy-placeholder` - Maastricht (EDYY) Delta Sectors
@@ -7,29 +9,28 @@
   - `uk` - UK (EG**, FH**, and SF**. Excludes EGGX)
   - `ireland` - Ireland (EI**)
   - `norway` - Norway (EN**)
+  - `spain` - Spain (LE**)
   - `czechia` - Czech Republic (LK**)
   - `austria` - Austria (LO**)
+  - `gibraltar` - Gibraltar (LX**)
   - `slovakia` - Slovakia (LZ**)
 - Hong Kong (https://vatglasses.uk/hongkong)
   - `hk` - Hong Kong (VH**) and Macau (VM**)
-- Nordics (https://vatglasses.uk/nordic)
-  - `iceland` - Iceland (BI**), Greenland (BG**), and the Faroe Islands (EK**)
-  - `norway` - Norway (EN**)
 - South Africa (https://vatglasses.uk/southafrica)
   - `southafrica` - South Africa (FA**) and Lesotho (FX**)
-- UK & Ireland (https://vatglasses.uk/ukireland)
-  - `uk` - UK (EG**, FH**, and SF**. Excludes EGGX)
-  - `ireland` - Ireland (EI**)
-  - `gibraltar` - Gibraltar (LX**)
 
 ## Redirects
 - Europe (https://vatglasses.uk/europe)
+  - https://vatglasses.uk/
   - https://vatglasses.uk/centraleurope
   - https://vatglasses.uk/germany
-- Nordics (https://vatglasses.uk/nordic)
+  - https://vatglasses.uk/nordic
   - https://vatglasses.uk/norway
-- UK & Ireland (https://vatglasses.uk/ukireland)
-  - https://vatglasses.uk/
+  - https://vatglasses.uk/spain
+  - https://vatglasses.uk/ukireland
+
+## Parameters
+When using a link to access the site, you can specify the centre coordinate of the map and zoom level in the web address as follows: https://vatglasses.uk/<page>?lat=<decimal>&lon=<decimal>&zoom=<integer>. Most FIRs are best viewed at a zoom level of 6 or 7.
 
 ## Changes
 Data sets are the smallest unit of splitting supported by VATGlasses. A single data set can be displayed on multiple pages, but it cannot be divided between pages - the whole data set must be displayed and all pages it is assigned to. Such a division would require the data set to be split into multiple data sets across separate files.
