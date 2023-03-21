@@ -7,11 +7,13 @@ This repository contains only **open-source** data. Not all FIRs contained on VA
 
 ### Managed by Local Staff
 - Austria (LO**). https://vatglasses.uk/europe (@seelenkrieger)
+- Canaries (GC**). https://vatglasses.uk/canaries (@rpuig2001)
 - Czechia (LK**). https://vatglasses.uk/europe (@seelenkrieger)
 - Belgium (EB**, also contains Luxembourg EL**). https://vatglasses.uk/europe (@MatisseBE)
 - Germany (ED** and ET**). https://vatglasses.uk/europe (@jannikvogel)
 - Hong Kong (VH**, also contains Macau VM**). https://vatglasses.uk/hongkong (@Syntax505)
 - Slovakia (LZ**). https://vatglasses.uk/europe (@seelenkrieger)
+- Spain (LE**). https://vatglasses.uk/europe (@rpuig2001)
 
 These data sets each have a nominated vACC staff member, who is responsible for maintaining the set within this repository. The nominated staff member also has access to our test repository, so will be able to review any changes you propose.
 
@@ -19,7 +21,6 @@ Please be aware that they are likely to receive periodic bulk updates when local
 
 ### Managed by the VATGlasses Team
 - Gibraltar (LX**). https://vatglasses.uk/ukireland
-  - **N.B.** Gibraltar should remain separate from the UK set to allow it to be displayed on both the UK/Ireland and Iberia pages.
 - Ireland (EI**). https://vatglasses.uk/ukireland and https://vatglasses.uk/europe
 - Maastricht (EDYY). https://vatglasses.uk/europe
   - Delta Sectors Only. Other sectors are included in national data sets.
@@ -38,4 +39,3 @@ Closed-source FIRs are managed solely by local VATSIM staff and are not open to 
 - Moldova (LU**). _Pending Release_
 - Norway (EN**). https://vatglasses.uk/nordic
 - Romania (LR**). _Pending Release_
-- Spain (LE** and GC**). _Pending Release_
