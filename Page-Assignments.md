@@ -4,9 +4,9 @@
 - Europe (https://vatglasses.uk/europe)
   - `iceland` - Iceland (BI**), Greenland (BG**), and the Faroe Islands (EK**)
   - `belux` - Belgium (EB**) and Luxembourg (EL**)
-  - `edyy-placeholder` - Maastricht (EDYY) Delta Sectors
   - `germany` - Germany (ED** and ET**)
   - `uk` - UK (EG**, FH**, and SF**. Excludes EGGX)
+  - `nl` - Maastricht (EDYY) Delta Sectors
   - `ireland` - Ireland (EI**)
   - `norway` - Norway (EN**)
   - `spain` - Spain (LE**)
