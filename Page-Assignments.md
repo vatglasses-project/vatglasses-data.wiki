@@ -23,14 +23,16 @@
 - Europe (https://vatglasses.uk/europe)
   - https://vatglasses.uk/
   - https://vatglasses.uk/centraleurope
-  - https://vatglasses.uk/germany
-  - https://vatglasses.uk/nordic
-  - https://vatglasses.uk/norway
-  - https://vatglasses.uk/spain
-  - https://vatglasses.uk/ukireland
+  - https://vatglasses.uk/germany - Centred on Germany
+  - https://vatglasses.uk/nordic - Centred on Norway
+  - https://vatglasses.uk/norway - Centred on Norway
+  - https://vatglasses.uk/spain - Centred on Iberia
+  - https://vatglasses.uk/ukireland - Centred on UK & Ireland
 
 ## Parameters
 When using a link to access the site, you can specify the centre coordinate of the map and zoom level in the web address as follows: https://vatglasses.uk/<page>?lat=<decimal>&lon=<decimal>&zoom=<integer>. Most FIRs are best viewed at a zoom level of 6 or 7.
+
+If you'd like a short link, centred on your country (similar to https://vatglasses.uk/ukireland), please let @lennycolton know and we'll add one for you.
 
 ## Changes
 Data sets are the smallest unit of splitting supported by VATGlasses. A single data set can be displayed on multiple pages, but it cannot be divided between pages - the whole data set must be displayed and all pages it is assigned to. Such a division would require the data set to be split into multiple data sets across separate files.
