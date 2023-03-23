@@ -12,6 +12,7 @@ This repository contains only **open-source** data. Not all FIRs contained on VA
 - Belgium (EB**, also contains Luxembourg EL**). https://vatglasses.uk/europe (@MatisseBE)
 - Germany (ED** and ET**). https://vatglasses.uk/europe (@jannikvogel)
 - Hong Kong (VH**, also contains Macau VM**). https://vatglasses.uk/hongkong (@Syntax505)
+- Portugal (LP**). https://vatglasses.uk/europe (@becas22)
 - Slovakia (LZ**). https://vatglasses.uk/europe (@seelenkrieger)
 - Spain (LE**). https://vatglasses.uk/europe (@rpuig2001)
 
@@ -20,12 +21,12 @@ These data sets each have a nominated vACC staff member, who is responsible for 
 Please be aware that they are likely to receive periodic bulk updates when local sector files change, so some pull requests may be rejected by local staff.
 
 ### Managed by the VATGlasses Team
-- Gibraltar (LX**). https://vatglasses.uk/ukireland
-- Ireland (EI**). https://vatglasses.uk/ukireland and https://vatglasses.uk/europe
+- Gibraltar (LX**). https://vatglasses.uk/europe
+- Ireland (EI**). https://vatglasses.uk/europe
 - Maastricht (EDYY). https://vatglasses.uk/europe
   - Delta Sectors Only. Other sectors are included in national data sets.
 - South Africa (FA**, also contains Lesotho FX**). https://vatglasses.uk/southafrica
-- United Kingdom (EG** and some overseas territories). https://vatglasses.uk/ukireland and https://vatglasses.uk/europe
+- United Kingdom (EG** and some overseas territories). https://vatglasses.uk/europe
 
 These data sets rely entirely on community support to remain current. VATGlasses is maintained by only one person, so naturally some data may become outdated. If you notice an issue - please do pull request in the necessary changes!
 
@@ -33,9 +34,12 @@ These data sets rely entirely on community support to remain current. VATGlasses
 Closed-source FIRs are managed solely by local VATSIM staff and are not open to public contributions. The current closed-sourced data sets are:
 
 - Denmark (EK**, excludes EKVG). _Pending Release_
+- Estonia (EE**). _Pending Release_
 - France (LF**). _Pending Release_
 - Hungary (LH**). _Pending Release_
 - Iceland (BI** and EKVG) and Greenland (BG**). https://vatglasses.uk/nordic
 - Moldova (LU**). _Pending Release_
 - Norway (EN**). https://vatglasses.uk/nordic
 - Romania (LR**). _Pending Release_
+- Switzerland (LS**). _Pending Release_
+- Ukraine (UK**). _Pending Release_
