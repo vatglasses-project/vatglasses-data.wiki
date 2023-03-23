@@ -12,6 +12,7 @@
   - `spain` - Spain (LE**)
   - `czechia` - Czech Republic (LK**)
   - `austria` - Austria (LO**)
+  - `portugal` - Portugal (LP**)
   - `gibraltar` - Gibraltar (LX**)
   - `slovakia` - Slovakia (LZ**)
 - Hong Kong (https://vatglasses.uk/hongkong)
