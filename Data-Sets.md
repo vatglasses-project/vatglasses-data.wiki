@@ -7,9 +7,10 @@ This repository contains only **open-source** data. Not all FIRs contained on VA
 
 ### Managed by Local Staff
 - Austria (LO**). https://vatglasses.uk/europe (@seelenkrieger)
+- Belgium (EB**, also contains Luxembourg EL**). https://vatglasses.uk/europe (@MatisseBE)
 - Canaries (GC**). https://vatglasses.uk/canaries (@rpuig2001)
 - Czechia (LK**). https://vatglasses.uk/europe (@seelenkrieger)
-- Belgium (EB**, also contains Luxembourg EL**). https://vatglasses.uk/europe (@MatisseBE)
+- Estonia (EE**). https://vatglasses.uk/europe (@mjpikat)
 - Germany (ED** and ET**). https://vatglasses.uk/europe (@jannikvogel)
 - Hong Kong (VH**, also contains Macau VM**). https://vatglasses.uk/hongkong (@Syntax505)
 - Portugal (LP**). https://vatglasses.uk/europe (@becas22)
