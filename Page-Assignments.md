@@ -5,6 +5,7 @@
   - `iceland` - Iceland (BI**), Greenland (BG**), and the Faroe Islands (EK**)
   - `belux` - Belgium (EB**) and Luxembourg (EL**)
   - `germany` - Germany (ED** and ET**)
+  - `estonia` - Estonia (EE**)
   - `uk` - UK (EG**, FH**, and SF**. Excludes EGGX)
   - `nl` - Maastricht (EDYY) Delta Sectors
   - `ireland` - Ireland (EI**)
