@@ -1,6 +1,6 @@
 ## Pages
-- Canaries (https://vatglasses.uk/canaries)
-  - `canaries` - Canary Islands (GC**)
+- Canada (https://vatglasses.uk/canada)
+  - `winnipeg` - Winnipeg FIR
 - Europe (https://vatglasses.uk/europe)
   - `iceland` - Iceland (BI**), Greenland (BG**), and the Faroe Islands (EK**)
   - `belux` - Belgium (EB**) and Luxembourg (EL**)
@@ -10,6 +10,7 @@
   - `nl` - Maastricht (EDYY) Delta Sectors
   - `ireland` - Ireland (EI**)
   - `norway` - Norway (EN**)
+  - `canaries` - Canary Islands (GC**)
   - `spain` - Spain (LE**)
   - `czechia` - Czech Republic (LK**)
   - `austria` - Austria (LO**)
