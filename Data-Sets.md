@@ -16,6 +16,7 @@ This repository contains only **open-source** data. Not all FIRs contained on VA
 - Portugal (LP**). https://vatglasses.uk/europe (@becas22)
 - Slovakia (LZ**). https://vatglasses.uk/europe (@seelenkrieger)
 - Spain (LE**). https://vatglasses.uk/europe (@rpuig2001)
+- Winnipeg. https://vatglasses.uk/canada (@wrmilten)
 
 These data sets each have a nominated vACC staff member, who is responsible for maintaining the set within this repository. The nominated staff member also has access to our test repository, so will be able to review any changes you propose.
 
