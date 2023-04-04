@@ -36,12 +36,5 @@ These data sets rely entirely on community support to remain current. VATGlasses
 ## Closed-Source Data
 Closed-source FIRs are managed solely by local VATSIM staff and are not open to public contributions. The current closed-sourced data sets are:
 
-- Denmark (EK**, excludes EKVG). _Pending Release_
-- France (LF**). _Pending Release_
-- Hungary (LH**). _Pending Release_
-- Iceland (BI** and EKVG) and Greenland (BG**). https://vatglasses.uk/europe
-- Moldova (LU**). _Pending Release_
-- Norway (EN**). https://vatglasses.uk/europe
-- Romania (LR**). _Pending Release_
-- Switzerland (LS**). _Pending Release_
-- Ukraine (UK**). _Pending Release_
+- Iceland (BI** and EKVG) and Greenland (BG**).
+- Norway (EN**).
