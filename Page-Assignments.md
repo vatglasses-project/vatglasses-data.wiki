@@ -1,36 +1,20 @@
 ## Pages
-- Canada (https://vatglasses.uk/canada)
-  - `winnipeg` - Winnipeg FIR
-- Europe (https://vatglasses.uk/europe)
-  - `iceland` - Iceland (BI**), Greenland (BG**), and the Faroe Islands (EK**)
-  - `belux` - Belgium (EB**) and Luxembourg (EL**)
-  - `germany` - Germany (ED** and ET**)
-  - `estonia` - Estonia (EE**)
-  - `uk` - UK (EG**, FH**, and SF**. Excludes EGGX)
-  - `nl` - Maastricht (EDYY) Delta Sectors
-  - `ireland` - Ireland (EI**)
-  - `norway` - Norway (EN**)
-  - `canaries` - Canary Islands (GC**)
-  - `spain` - Spain (LE**)
-  - `czechia` - Czech Republic (LK**)
-  - `austria` - Austria (LO**)
-  - `portugal` - Portugal (LP**)
-  - `gibraltar` - Gibraltar (LX**)
-  - `slovakia` - Slovakia (LZ**)
-- Hong Kong (https://vatglasses.uk/hongkong)
-  - `hk` - Hong Kong (VH**) and Macau (VM**)
-- South Africa (https://vatglasses.uk/southafrica)
-  - `southafrica` - South Africa (FA**) and Lesotho (FX**)
+All FIRs are now displayed on the same page.
 
 ## Redirects
-- Europe (https://vatglasses.uk/europe)
-  - https://vatglasses.uk/
-  - https://vatglasses.uk/centraleurope
-  - https://vatglasses.uk/germany - Centred on Germany
-  - https://vatglasses.uk/nordic - Centred on Norway
-  - https://vatglasses.uk/norway - Centred on Norway
-  - https://vatglasses.uk/spain - Centred on Iberia
-  - https://vatglasses.uk/ukireland - Centred on UK & Ireland
+- https://vatglasses.uk/canada -> https://vatglasses.uk?lat=57.00&lon=-106.90&zoom=5
+- https://vatglasses.uk/canaries -> https://vatglasses.uk?lat=26.35&lon=-18.40&zoom=6
+- https://vatglasses.uk/centraleurope -> https://vatglasses.uk?lat=51.90&lon=9.00&zoom=7
+- https://vatglasses.uk/europe -> https://vatglasses.uk?lat=55.60&lon=-16.35&zoom=4
+- https://vatglasses.uk/germany -> https://vatglasses.uk?lat=51.90&lon=9.00&zoom=7
+- https://vatglasses.uk/hongkong -> https://vatglasses.uk?lat=19.55&lon=113.70&zoom=7
+- https://vatglasses.uk/nordic -> https://vatglasses.uk?lat=65.25&lon=7.70&zoom=5
+- https://vatglasses.uk/norway -> https://vatglasses.uk?lat=65.25&lon=7.70&zoom=5
+- https://vatglasses.uk/estonia -> https://vatglasses.uk?lat=59.00&lon=22.10&zoom=7
+- https://vatglasses.uk/romania -> https://vatglasses.uk?lat=45.80&lon=24.50&zoom=7
+- https://vatglasses.uk/spain -> https://vatglasses.uk?lat=39.85&lon=-5.25&zoom=6
+- https://vatglasses.uk/southafrica -> https://vatglasses.uk?lat=-29.70&lon=23.25&zoom=6
+- https://vatglasses.uk/ukireland -> https://vatglasses.uk?lat=54.55&lon=-3.70&zoom=6
 
 ## Parameters
 When using a link to access the site, you can specify the centre coordinate of the map and zoom level in the web address as follows: https://vatglasses.uk/<page\>?lat=\<decimal\>&lon=\<decimal\>&zoom=\<integer\>. Most FIRs are best viewed at a zoom level of 6 or 7.
