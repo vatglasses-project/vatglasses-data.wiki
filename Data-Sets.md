@@ -27,7 +27,7 @@ Please be aware that they are likely to receive periodic bulk updates when local
 - Ireland (EI**).
 - Maastricht (EDYY).
   - Delta Sectors Only. Other sectors are included in national data sets.
-- North Atlantic (EGGX and CZQX).
+- North Atlantic (EGGX and CZQO).
 - South Africa (FA**, also contains Lesotho FX**).
 - United Kingdom (EG** and some overseas territories).
 
