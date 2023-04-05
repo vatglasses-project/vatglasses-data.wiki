@@ -10,6 +10,7 @@ This repository contains only **open-source** data. Not all FIRs contained on VA
 - Belgium (EB**, also contains Luxembourg EL**) - @MatisseBE
 - Canaries (GC**) - @rpuig2001
 - Czechia (LK**) - @seelenkrieger
+- Edmonton (CZEG) - @czeg-fc
 - Estonia (EE**) - @mjpikat
 - Germany (ED** and ET**) - @jannikvogel
 - Hong Kong (VH**, also contains Macau VM**) - @Syntax505
