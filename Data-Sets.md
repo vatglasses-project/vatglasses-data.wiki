@@ -1,4 +1,4 @@
-VATGlasses is formed of lots of individual data sets. Each data set covers one (and occasionally multiple) countries, usually within the remit of a single vACC. Occasionally, a country is split into multiple datasets (e.g. if it is split across several divisions), but in most cases this should be avoided.
+VATGlasses is formed of lots of individual data sets. Each data set covers one (and occasionally multiple) countries, usually within the remit of a single vACC. Occasionally, a country is split into multiple datasets (e.g. if it's very big or split across several divisions), but in most cases this should be avoided.
 
 Every data set is contained within a separate file and the file structure is identical throughout. Some VATGlasses pages display multiple data sets at once and some data sets are displayed on multiple VATGlasses pages.
 
