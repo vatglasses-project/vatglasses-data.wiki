@@ -34,9 +34,11 @@ Please be aware that they are likely to receive periodic bulk updates when local
 - Maastricht Netherlands (EDYY)
   - Delta Sectors Only
 - Moncton (CZQM) & Gander Domestic (CZQX)
+- Montreal (CZUL)
 - North Atlantic (EGGX and CZQO)
 - South Africa (FA**, also contains Lesotho FX**)
 - United Kingdom (EG** and some overseas territories)
+- Vancouver (CZVR)
 
 These data sets rely entirely on community support to remain current. VATGlasses is maintained by only one person, so naturally some data may become outdated. If you notice an issue - please do pull request in the necessary changes!
 
