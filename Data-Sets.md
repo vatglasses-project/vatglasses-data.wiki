@@ -12,9 +12,13 @@ This repository contains only **open-source** data. Not all FIRs contained on VA
 - Czechia (LK**) - @seelenkrieger
 - Edmonton (CZEG) - @czeg-fc
 - Estonia (EE**) - @mjpikat
+- Finland (EF**) - @ottotuhkunen
 - Germany (ED** and ET**) - @jannikvogel
 - Hong Kong (VH**, also contains Macau VM**) - @Syntax505
+- Hungary (LH**) - @seelenkrieger
+- Moldova (LU**) - @tgpetrica
 - Portugal (LP**) - @becas22
+- Romania (LR**) - @tgpetrica
 - Slovakia (LZ**) - @seelenkrieger
 - Spain (LE**) - @rpuig2001
 - Winnipeg (CZWG) - @wrmilten
@@ -24,6 +28,7 @@ These data sets each have a nominated vACC staff member, who is responsible for 
 Please be aware that they are likely to receive periodic bulk updates when local sector files change, so some pull requests may be rejected by local staff.
 
 ### Managed by the VATGlasses Team
+- Denmark (EK**)
 - Gibraltar (LX**)
 - Ireland (EI**)
 - Maastricht Netherlands (EDYY)
