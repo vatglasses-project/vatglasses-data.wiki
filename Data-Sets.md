@@ -31,6 +31,7 @@ Please be aware that they are likely to receive periodic bulk updates when local
 - Denmark (EK**)
 - Gibraltar (LX**)
 - Ireland (EI**)
+- Latvia (EV**)
 - Maastricht Netherlands (EDYY)
   - Delta Sectors Only
 - Moncton (CZQM) & Gander Domestic (CZQX)
