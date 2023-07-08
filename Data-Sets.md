@@ -19,6 +19,7 @@ This repository contains only **open-source** data. Not all FIRs contained on VA
 - Moldova (LU**) - @tgpetrica
 - Portugal (LP**) - @becas22
 - Romania (LR**) - @tgpetrica
+- Santa Maria (LPPO) - @becas22
 - Slovakia (LZ**) - @seelenkrieger
 - Spain (LE**) - @rpuig2001
 - Winnipeg (CZWG) - @wrmilten
