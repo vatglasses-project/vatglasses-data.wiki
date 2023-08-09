@@ -17,6 +17,7 @@ List of all possible ATC sectors. Sectors will always be visible unless deactiva
   - `docs` - _Optional_ Array of Strings - Part of an ongoing project, not to be used outside of the UK.
   - `fua` - _Optional_ Array of Objects - Date/Time restrictions on sector's availability. Not shown on the map outside of designated times.
   - `owner` - Array of Strings - ID of owning positions (in descending order of priority) in top-level `positions` array.
+    - Positions from other data files can be referenced in the format `country/position`, where `position` is defined in `country.json`.
   - `sectors` - Array of Objects - Uniform blocks of airspace making up this ATC sector. Each element must have the same lateral boundaries at all altitudes.
     - `min` - _Optional_ Integer - Minimum altitude (inclusive) for this sector.
     - `max` - _Optional_ Integer - Maximum altitude (inclusive) for this sector.
@@ -62,7 +63,8 @@ List of all possible airports. An airport must be defined here before it can be 
   - `runways` - _Optional_ Array of Strings - Possible runway configurations. Only define runways if this airport's runway configuration affects airspace structure.
   - `default` - _Optional_ Boolean (assumed `true` if omitted) - Use the default ownership structure (above TWR) for this airport (F_APP > APP > `topdown`).
   - `topdown` - _Optional_ Array of Strings - ID of owning positions (Above TWR, in descending order of priority) in top-level `positions` array.
-  - `major` - _Optional_ String - ID of another `airports` entry, whose ownership order (above TWR) should be followed if this airport's ownership order is exhausted. Several airports can be chained into a hierarchy in this fashion.
+    - Positions from other data files can be referenced in the format `country/position`, where `position` is defined in `country.json`.
+  - `major` - _Optional_ String - ID of another `airports` entry in this file, whose ownership order (above TWR) should be followed if this airport's ownership order is exhausted. Several airports can be chained into a hierarchy in this fashion.
   - `end` - _Optional_ Object of Objects (Key - String - Equivalent to `type` in `position` entries)
     - Each object may contain any number of key-value pairs, in the same format as `callsigns` entries. This allows the generic `callsigns` entries to be overriden for this airport without explicitly defining `positions` entries.
 
