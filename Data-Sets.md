@@ -13,6 +13,7 @@ This repository contains only **open-source** data. Not all FIRs contained on VA
 - Czechia (LK**) - @seelenkrieger
 - Edmonton (CZEG) - @czeg-fc
 - Estonia (EE**) - @mjpikat
+- Eurocontrol (EUC-xx) - @tgpetrica
 - Finland (EF**) - @ottotuhkunen
 - Germany (ED** and ET**) - @jannikvogel
 - Greece (LG**) - @SpyrosTTK
