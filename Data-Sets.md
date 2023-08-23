@@ -26,7 +26,7 @@ This repository contains only **open-source** data. Not all FIRs contained on VA
 - Romania (LR**) - @tgpetrica
 - Santa Maria (LPPO) - @becas22
 - Slovakia (LZ**) - @seelenkrieger
-- Spain (LE**) - @rpuig2001
+- Spain (Mainland - LE**) - @rpuig2001
 - Winnipeg (CZWG) - @wrmilten
 
 These data sets each have a nominated vACC staff member, who is responsible for maintaining the set within this repository. The nominated staff member also has access to our test repository, so will be able to review any changes you propose.
