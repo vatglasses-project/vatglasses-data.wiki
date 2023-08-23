@@ -19,6 +19,7 @@ This repository contains only **open-source** data. Not all FIRs contained on VA
 - Greece (LG**) - @SpyrosTTK
 - Hong Kong (VH**, also contains Macau VM**) - @Syntax505
 - Hungary (LH**) - @seelenkrieger
+- Lithuania (EY**) - @tgpetrica
 - Moldova (LU**) - @tgpetrica
 - Netherlands (EH**) - @thijsschepman
 - Portugal (LP**) - @becas22
@@ -46,6 +47,8 @@ Please be aware that they are likely to receive periodic bulk updates when local
 - Vancouver (CZVR)
 
 These data sets rely entirely on community support to remain current. VATGlasses is maintained by only one person, so naturally some data may become outdated. If you notice an issue - please do pull request in the necessary changes!
+
+If you are a member of local staff and would like to take ownership for your data set, please open an issue.
 
 ## Closed-Source Data
 Closed-source FIRs are managed solely by local VATSIM staff and are not open to public contributions. The current closed-sourced data sets are:
