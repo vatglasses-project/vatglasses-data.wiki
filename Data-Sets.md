@@ -6,6 +6,7 @@ Every data set is contained within a separate file and the file structure is ide
 This repository contains only **open-source** data. Not all FIRs contained on VATGlasses are open-source, but all open-source data sets welcome community contributions - please feel free to pull request a change if you notice an issue! The current open-source data sets are:
 
 ### Managed by Local Staff
+- Albuquerque (KZAB) - @abusivemilk
 - Austria (LO**) - @seelenkrieger
 - Belgium (EB**, also contains Luxembourg EL**) - @MatisseBE
 - Canaries (GC**) - @rpuig2001
