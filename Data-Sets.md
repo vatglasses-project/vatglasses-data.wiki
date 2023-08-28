@@ -42,8 +42,10 @@ Please be aware that they are likely to receive periodic bulk updates when local
 - Latvia (EV**)
 - Moncton (CZQM) & Gander Domestic (CZQX)
 - Montreal (CZUL)
+- New York Oceanic (KZWY)
 - North Atlantic (EGGX and CZQO)
 - South Africa (FA**, also contains Lesotho FX**)
+- Toronto (CZYZ)
 - United Kingdom (EG** and some overseas territories)
 - Vancouver (CZVR)
 
