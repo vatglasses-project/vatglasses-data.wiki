@@ -3,10 +3,7 @@ Data is stored in a JSON file. Generally, you should aim for one vACC per file. 
 Files should be formatted in accordance with the following schema:
 
 ## Bounds
-Restricts the area within which flights will be displayed. Flights to be within the bounds of at least one data set on a page to be displayed on that page. If no bounds are defined, all flights will be displayed.
-
-`bounds` - _Optional_ Array of Arrays
-  - Arrays of Decimals - Coordinate pairs (signed decimal degrees)
+Deprecated.
 
 ## Airspace
 List of all possible ATC sectors. Sectors will always be visible unless deactivated by a time or runway restriction. It is possible to make a sector invisible without removing it by assigning it to a non-existent runway, but this is not recommended except for testing purposes. Each ATC sector is formed of sub-sectors; these must be uniform blocks with consistent lateral boundaries at all levels. Sub-sectors can then be combined to create more complex shapes.
@@ -58,6 +55,7 @@ Parameters to be used when auto-creating callsigns for undefined airport positio
 List of all possible airports. An airport must be defined here before it can be displayed, control runway-dependent airspace, or auto-create ADC positions.
 
 `airports` - Object of Objects (Key - String - ICAO code of airport _and/or_ equivalent to `prefix` in `position` entries, as desired)
+  - `pre` - _Optional_ Array of Strings - Valid logon callsign prefixes, if different from the airport's ICAO code. Generally not required outside of the USA and Australia.
   - `callsign` - String - Airport voice callsign (paired with position voice callsigns in `callsigns` entries to generate generic callsigns where `positions` does not contain a valid entry.)
   - `coord` - _Optional_ Array of Decimals - Coordinate pairs (signed decimal degrees).
   - `runways` - _Optional_ Array of Strings - Possible runway configurations. Only define runways if this airport's runway configuration affects airspace structure.
