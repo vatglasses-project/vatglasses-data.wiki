@@ -9,6 +9,7 @@ This repository contains only **open-source** data. Not all FIRs contained on VA
 - Albuquerque (KZAB) - @abusivemilk
 - Austria (LO**) - @seelenkrieger
 - Belgium (EB**, also contains Luxembourg EL**) - @MatisseBE
+- Bulgaria (LB**) - @KristianKaragyozov
 - Canaries (GC**) - @rpuig2001
 - Cyprus (LC**) - @SpyrosTTK
 - Czechia (LK**) - @seelenkrieger
