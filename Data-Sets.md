@@ -27,6 +27,7 @@ The current open-source data sets are:
 - Germany (ED** and ET**) - @jannikvogel
 - Greece (LG**) - @SpyrosTTK
 - Hong Kong (VH**, also contains Macau VM**) - @Syntax505
+- Houston (KZHU) - @jivebiscuit
 - Hungary (LH**) - @seelenkrieger
 - Ireland (EI**) - @Fechulo
 - Italy (LI**) - @mferraroni
