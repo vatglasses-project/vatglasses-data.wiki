@@ -14,8 +14,11 @@ All FIRs are now displayed on the same page.
 - https://vatglasses.uk/romania -> https://vatglasses.uk?lat=45.80&lon=24.50&zoom=7
 - https://vatglasses.uk/spain -> https://vatglasses.uk?lat=39.85&lon=-5.25&zoom=6
 - https://vatglasses.uk/southafrica -> https://vatglasses.uk?lat=-29.70&lon=23.25&zoom=6
+- https://vatglasses.uk/turkey -> https://vatglasses.uk?lat=39.57&lon=34.30&zoom=6
+- https://vatglasses.uk/turkiye -> https://vatglasses.uk/turkey
 - https://vatglasses.uk/ukireland -> https://vatglasses.uk?lat=54.55&lon=-3.70&zoom=6
 - https://vatglasses.uk/zab -> https://vatglasses.uk?lat=33.282&lon=-107.281&zoom=6
+- https://vatglasses.uk/zhu -> https://vatglasses.uk?lat=29.43&lon=-94.61&zoom=6
 
 ## Parameters
 When using a link to access the site, you can specify the centre coordinate of the map and zoom level in the web address as follows: https://vatglasses.uk/<page\>?lat=\<decimal\>&lon=\<decimal\>&zoom=\<integer\>. Most FIRs are best viewed at a zoom level of 6 or 7.
