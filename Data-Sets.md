@@ -73,13 +73,15 @@ If you are a member of local staff and would like to take ownership over your da
 - South Africa (FA**, also contains Lesotho FX**)
 
 ### Pacific
+**_All Sectors_**
+- Isla de Pascua (SCIZ)
+- Oakland Oceanic (KZAK)
+- Tokyo Oceanic (RJTG)
+
 **_Upper Sectors Only_**
 - Auckland Oceanic (NZZO & NZCM, also covers Tahiti NT**)
 - Brisbane & Melbourne Oceanic (Y***, also covers Nauru AN** and Solomon Islands AG**)
-- Isla de Pascua (SCIZ)
 - Nadi (NF**, also covers Port Vila NV** and Noumea NW**)
-- Oakland Oceanic (KZAK)
-- Tokyo Oceanic (RJTG)
 
 ### United Kingdom
 Unlike other sets in this category, data for the UK is actively managed by our team. VATGlasses began in the UK so our team is in regular contact with the UK staff team to ensure that the sectorisation remains current.
