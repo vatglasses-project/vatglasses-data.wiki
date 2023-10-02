@@ -9,7 +9,7 @@ These data sets each have a nominated vACC staff member, who is responsible for 
 
 Please be aware that they are likely to receive periodic bulk updates when local sector files change, so some pull requests may be rejected by local staff.
 
-A full list of locally managed data sets can be found [here](https://github.com/lennycolton/vatglasses-data/blob/main/Owners.xlsx). 
+A full list of locally managed data sets can be found [here](https://github.com/lennycolton/vatglasses-data/blob/main/Owners.xlsx). **N.B.** Some of the listed data sets may still be under development and not yet ready for release.
 
 ## Managed by the VATGlasses Team
 
