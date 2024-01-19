@@ -40,7 +40,7 @@ List of all assignable ATC positions. A position must be defined here before it 
     - `hex` - String - Colour, must be a hex value in the format `"#rrggbb"`.
   - `pre` - Array of Strings - Valid prefixes in logon callsign (text before the first `_`).
   - `type` - String - Suffix of logon callsign (text after the final `_`).
-  - `frequency` - _Optional_ - String - Exact frequency of position. If omitted, all positions of the correct type with a valid prefix will match and be displayed together. *e.g.* If you want to create a catch-all `ATL_CTR` and display all online `ATL_CTR`s for every sector, to account for dynamic sectorisation.
+  - `frequency` - _Optional_ - String - Exact frequency of position. If omitted, all positions of the correct type with a valid prefix will match and be displayed together. **e.g.** If you want to create a catch-all `ATL_CTR` and display all online `ATL_CTR`s for every sector, to account for dynamic sectorisation.
   - `callsign` - String - Voice callsign of position.
 
 ## Callsigns
