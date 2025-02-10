@@ -18,7 +18,7 @@ All FIRs are now displayed on the same page.
 - https://vatglasses.uk/turkiye -> https://vatglasses.uk/turkey
 - https://vatglasses.uk/ukireland -> https://vatglasses.uk?lat=54.55&lon=-3.70&zoom=6
 - https://vatglasses.uk/zab -> https://vatglasses.uk?lat=33.282&lon=-107.281&zoom=6
-- https://vatglasses.uk/zlc -> https://vatglasses.uk/?lat=33.282&lon=-107.281&zoom=6
+- https://vatglasses.uk/zlc -> https://vatglasses.uk/?lat=42.926&lon=-111.042&zoom=6
 - https://vatglasses.uk/zhu -> https://vatglasses.uk?lat=29.43&lon=-94.61&zoom=6
 
 ## Parameters
