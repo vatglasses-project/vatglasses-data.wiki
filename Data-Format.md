@@ -59,7 +59,7 @@ List of all possible airports. An airport must be defined here before it can be 
   - `callsign` - String - Airport voice callsign (paired with position voice callsigns in `callsigns` entries to generate generic callsigns where `positions` does not contain a valid entry.)
   - `coord` - _Optional_ Array of Decimals - Coordinate pairs (signed decimal degrees).
   - `runways` - _Optional_ Array of Strings - Possible runway configurations. Only define runways if this airport's runway configuration affects airspace structure.
-  - `default` - _Optional_ Boolean (assumed `true` if omitted) - Use the default ownership structure (above TWR) for this airport (F_APP > APP > `topdown`).
+  - `default` - _Optional_ Boolean (assumed `true` if omitted) - Auto-assign the default APP/DEP controllers (above TWR) for this airport (DEP > F_APP > APP > `topdown`).
   - `topdown` - _Optional_ Array of Strings - ID of owning positions (Above TWR, in descending order of priority) in top-level `positions` array.
     - Positions from other data files can be referenced in the format `country/position`, where `position` is defined in `country.json`.
   - `major` - _Optional_ String - ID of another `airports` entry in this file, whose ownership order (above TWR) should be followed if this airport's ownership order is exhausted. Several airports can be chained into a hierarchy in this fashion.
