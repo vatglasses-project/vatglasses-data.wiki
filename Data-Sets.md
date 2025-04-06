@@ -18,3 +18,9 @@ These data sets rely entirely on community support to remain current. VATGlasses
 If you are a member of local staff and would like to take ownership over your data set, please open an issue.
 
 A full list of VATGlasses-managed data sets can be found [here](https://github.com/lennycolton/vatglasses-data/blob/main/Owners.xlsx). 
+
+## Special Data Sets
+
+`nodata.json` contains basic data (FIR boundaries, airport definitions without ownership, and blanket CTR position definitions) for all FIRs which are not part of a VATGlasses data set.
+
+`fss.json` contains position definitions for large FSS positions which cover sectors across many VATGlasses data sets.
