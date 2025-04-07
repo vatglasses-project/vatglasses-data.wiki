@@ -14,7 +14,7 @@ List of all possible ATC sectors. Sectors will always be visible unless deactiva
   - `docs` - _Optional_ Array of Strings - Part of an ongoing project, not to be used outside of the UK.
   - `fua` - _Optional_ Array of Objects - Date/Time restrictions on sector's availability. Not shown on the map outside of designated times.
   - `owner` - Array of Strings - ID of owning positions (in descending order of priority) in top-level `positions` array.
-    - Positions from other data files can be referenced in the format `country/position`, where `position` is defined in `country.json`.
+    - Positions from other data sets can be referenced in the format `country/position`, where `position` is defined in the `country` data set.
   - `sectors` - Array of Objects - Uniform blocks of airspace making up this ATC sector. Each element must have the same lateral boundaries at all altitudes.
     - `min` - _Optional_ Integer - Minimum altitude (inclusive) for this sector.
     - `max` - _Optional_ Integer - Maximum altitude (inclusive) for this sector.
@@ -54,17 +54,17 @@ Parameters to be used when auto-creating callsigns for undefined airport positio
 ### Airports
 List of all possible airports. An airport must be defined here before it can be displayed, control runway-dependent airspace, or auto-create ADC positions.
 
-`airports` - Object of Objects (Key - String - ICAO code of airport _and/or_ equivalent to `prefix` in `position` entries, as desired)
+`airports` - Object of Objects (Key - String - ICAO code of airport)
   - `pre` - _Optional_ Array of Strings - Valid logon callsign prefixes, if different from the airport's ICAO code. Generally not required outside of the USA and Australia.
   - `callsign` - String - Airport voice callsign (paired with position voice callsigns in `callsigns` entries to generate generic callsigns where `positions` does not contain a valid entry.)
   - `coord` - _Optional_ Array of Decimals - Coordinate pairs (signed decimal degrees).
   - `runways` - _Optional_ Array of Strings - Possible runway configurations. Only define runways if this airport's runway configuration affects airspace structure.
   - `default` - _Optional_ Boolean (assumed `true` if omitted) - Auto-assign the default APP/DEP controllers (above TWR) for this airport (DEP > F_APP > APP > `topdown`).
   - `topdown` - _Optional_ Array of Strings - ID of owning positions (Above TWR, in descending order of priority) in top-level `positions` array.
-    - Positions from other data files can be referenced in the format `country/position`, where `position` is defined in `country.json`.
+    - Positions from other data sets can be referenced in the format `country/position`, where `position` is defined in `country.json`.
   - `major` - _Optional_ String - ID of another `airports` entry in this file, whose ownership order (above TWR) should be followed if this airport's ownership order is exhausted. Several airports can be chained into a hierarchy in this fashion.
   - `end` - _Optional_ Object of Objects (Key - String - Equivalent to `type` in `position` entries)
     - Each object may contain any number of key-value pairs, in the same format as `callsigns` entries. This allows the generic `callsigns` entries to be overriden for this airport without explicitly defining `positions` entries.
 
 
-Airport coordinates should be the same format as in the VATSpy files (https://github.com/vatsimnetwork/vatspy-data-project). Please be aware that copying coordinates directly from this repository will require you to add an attribution to each airport in your data file.
+Airport coordinates should be the same format as in the VATSpy files (https://github.com/vatsimnetwork/vatspy-data-project). Please be aware that copying coordinates directly from this repository will require you to add an attribution to each airport in your data set.
