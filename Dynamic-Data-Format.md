@@ -4,13 +4,13 @@ Files should be formatted in accordance with the following schema:
 
 ## Directory Structure
 
-  -`fir code`
-    -`airspace.json`
-    -`positions.json`
-    -`ownership`
-      -`default.json`
-      -`option2.json`
-      -`option3.json`
+  - `fir code`
+    - `airspace.json`
+    - `positions.json`
+    - `ownership`
+      - `default.json`
+      - `option2.json`
+      - `option3.json`
 
 ## Airspace JSON
 `airspace.json` stores airspace & airport data.
