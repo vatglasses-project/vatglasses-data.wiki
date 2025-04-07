@@ -4,7 +4,7 @@ Files should be formatted in accordance with the following schema:
 
 ## Directory Structure
 
-  - `FIR Code`
+  - `vACC Code`
     - `airspace.json`
     - `positions.json`
     - `ownership`
