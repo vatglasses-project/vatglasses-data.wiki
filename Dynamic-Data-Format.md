@@ -77,7 +77,9 @@ Parameters to be used when auto-creating callsigns for undefined airport positio
     - **Value** - String - Position voice callsign (paired with airport voice callsign).
 
 ## Ownership JSONs
-The `ownership` directory can contain any number of ownership data files. One should be named `default.json`. When all controllers in the data set (including all defined positions and all controllers associated to airports in the data set) log off, VATGlasses clears the active ownership settings and loads `default.json`, instead.
+The `ownership` directory can contain any number of ownership data files. One of them should be named `default.json`.
+
+When all controllers in the data set (including all defined positions and all controllers associated to airports in the data set) log off, VATGlasses clears the active ownership settings and loads `default.json`, instead.
 
 There are two Ownership file formats:
   - [Ownership](https://github.com/lennycolton/vatglasses-data/wiki/Ownership-Data-Format)
