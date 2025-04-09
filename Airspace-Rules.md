@@ -1,4 +1,4 @@
-### Airspace Classes
+## Airspace Classes
 
 All controlled airspace (ICAO Classes A-E or equivalent) should be displayed where possible.
 
@@ -19,12 +19,12 @@ Uncontrolled airspace (ICAO Classes F & G or equivalent) should not be displayed
 
 Do not include FIS/Information/Advisory sectors, unless the airspace meets one of the above conditions.
 
-### Sector Drawings
+## Sector Drawings
 Try to avoid overlapping sectors, where possible. If multiple controllers share a single airspace block (e.g. Copenhagen Approach & Departure or London Terminal NW), assign the sector to one controller only.
 
 In some areas (e.g. Greenland), overlaps between local ATC and an overlying sector may be beneficial.
 
-### Time Restrictions
+## Time Restrictions
 To simulate time-limited controlled airspace and ATC sector boundaries, use the `fua` property for the relevant sectors.
 
 Sectors will not display on the main site or the `/all` page outside of their operating times.
