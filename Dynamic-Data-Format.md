@@ -21,6 +21,7 @@ List of all possible ATC sectors. Sectors will always be visible on the `/all` p
 `airspace` - Object of Objects (Key - String - used to reference airspace in assignment files, via `airspace` entry keys.)
   - `id` - String - Name of ATC Sector
   - `group` - String - ID of sector's group in top-level `groups` array.
+  - `parent` - _Optional_ String - Key of another entry in the `airspace` object. Used only to organise the layout of the Ownership Editor page in the admin panel. No other effect on functionality.
   - `docs` - _Optional_ Array of Strings - Part of an ongoing project, not to be used outside of the UK.
   - `fua` - _Optional_ Array of Objects - Date/Time restrictions on sector's availability. Not shown on the map outside of designated times.
   - `sectors` - Array of Objects - Uniform blocks of airspace making up this ATC sector. Each element must have the same lateral boundaries at all altitudes.
@@ -46,9 +47,18 @@ List of all possible airports. An airport must be defined here before it can be 
   - `pre` - _Optional_ Array of Strings - Valid logon callsign prefixes, if different from the airport's ICAO code. Generally not required outside of the USA and Australia.
   - `callsign` - String - Airport voice callsign (paired with position voice callsigns in `callsigns` entries to generate generic callsigns where `positions` does not contain a valid entry.)
   - `coord` - _Optional_ Array of Decimals - Coordinate pairs (signed decimal degrees).
+  - `editor` _Optional_ Boolean (assumed `false` if omitted) - If `true`, this airport is displayed and assignable on the Ownership Editor page in the admin panel.
+  - `parent` _Optional_ Object - Default settings to be used on.the Ownership Editor page in the admin panel
+    - `automatch` - _Optional_ Boolean (assumed `true` if omitted) - Auto-assign the default APP/DEP controllers (above TWR) for this airport (DEP > F_APP > APP).
+    - `position` - _Optional_ String - The ID of the entity to which this airport is assigned. Multiple types of entity are supported. Select which type of entity using the  `type` property in this object. If no `type` is defined, the default option is `"sector"`.
+    - `type` - _Optional_ String (assumed `sector` if omitted) - Type of owner. There are three options:
+      - `"major"` - Assign to another `airports` entry in this data set, and follow its ownership order (above TWR)
+      - `"position"` - Assign to a a `positions` entry in this data set.
+      - `"sector"` - Assign to an `airspace` entry in this data set. That sector's owner will also own this airport.
   - `runways` - _Optional_ Array of Strings - Possible runway configurations. Only define runways if this airport's runway configuration affects airspace structure.
   - `end` - _Optional_ Object of Objects (Key - String - Equivalent to `type` in `position` entries)
     - Each object may contain any number of key-value pairs, in the same format as `callsigns` entries. This allows the generic `callsigns` entries to be overriden for this airport without explicitly defining `positions` entries.
+  
 
 
 Airport coordinates should be the same format as in the VATSpy files (https://github.com/vatsimnetwork/vatspy-data-project). Please be aware that copying coordinates directly from this repository will require you to add an attribution to each airport in your data set.
