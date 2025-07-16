@@ -8,7 +8,7 @@ Uncontrolled airspace (ICAO Classes F & G or equivalent) should not be displayed
   * If airways assume a different class, include that class, as well.
 * The FIR uses blanket controlled airspace at very low altitude (e.g. Class E in the USA)
   * Include Class G airspace in the sector.
-* The FIR has blanket radio-mandatory status (e.g. parts of China).
+* The FIR has blanket radio-mandatory status (e.g. Australia).
   * Include Class G airspace in the sector.
 * Controlled airspace exists but has two bases - one at an altitude or flight level, relative to sea level (AMSL), and another at a height, relative to ground level (AGL).
   * Define the sector using the altitude base.
