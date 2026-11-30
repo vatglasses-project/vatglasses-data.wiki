@@ -78,6 +78,14 @@ List of all assignable ATC positions. A position must be defined here before it 
   - `frequency` - _Optional_ - String - Exact frequency of position. If omitted, all positions of the correct type with a valid prefix will match and be displayed together. **e.g.** If you want to create a catch-all `CZQO_CTR` and display all online `CZQO_x_CTR`s for every sector, to account for dynamic sectorisation.
   - `callsign` - String - Voice callsign of position.
 
+### Extend
+Controls the circumstances under which the controller acting as one `position` can extend to cover other `positions` in the data set.
+
+`extend` - _Optional_ - Object - If undefined, no position will be able to extend.
+  - `type` - String - Determines extending behaviour. May be set to one of two values:
+    - `"match"` - Extend in the VATPAC/VATNZ style. The extending controller declares the ID and frequency of the extended positions in their controller ATIS. Each position is operated using its own primary frequency. If the ID and frequency declared don't match, the position is not extended.
+    - `"override"` - Extend in the VATJPN style. The extending controller declares the ID and frequency of the extended positions in their controller ATIS. They also have the option to declare their own primary frequency, instead. Positions declared with any other frequency are ignored.
+
 ### Callsigns
 Parameters to be used when auto-creating callsigns for undefined airport positions. This section allows freedom to differentiate between e.g. AFIS and ATC towers or Apron and Ground controllers, without defining them explicitly.
 
