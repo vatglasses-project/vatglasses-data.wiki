@@ -3,9 +3,9 @@
 All controlled airspace (ICAO Classes A-E or equivalent) should be displayed where possible.
 
 Uncontrolled airspace (ICAO Classes F & G or equivalent) should not be displayed unless one of the following applies:
-* The airspace underlies or is part of an Oceanic sector (OCA).
-  * Mark clearly as Class G.
-  * If airways assume a different class, include that class, as well.
+* The airspace underlies or is part of a Oceanic sector (OCA) that uses blanket Class G airspace.
+  * This is relatively unusual. Airspace underneath a normal, Class A, oceanic sector should not be included.
+  * Examples: Argentina and Greenland
 * The FIR uses blanket controlled airspace at very low altitude (e.g. Class E in the USA)
   * Include Class G airspace in the sector.
 * The FIR has blanket radio-mandatory status (e.g. Australia).
