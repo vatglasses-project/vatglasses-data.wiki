@@ -47,9 +47,14 @@ List of all assignable ATC positions. A position must be defined here before it 
 Controls the circumstances under which the controller acting as one `position` can extend to cover other `positions` in the data set.
 
 `extend` - _Optional_ - Object - If undefined, no position will be able to extend.
-  - `type` - String - Determines extending behaviour. May be set to one of two values:
+  - `type` - String - Determines automatic extending behaviour. May be set to one of two values:
     - `"match"` - Extend in the VATPAC/VATNZ style. The extending controller declares the ID and frequency of the extended positions in their controller ATIS. Each position is operated using its own primary frequency. If the ID and frequency declared don't match, the position is not extended.
     - `"override"` - Extend in the VATJPN style. The extending controller declares the ID and frequency of the extended positions in their controller ATIS. They also have the option to declare their own primary frequency, instead. Positions declared with any other frequency are ignored.
+  - `maps` - Array of Objects - Allows manual extensions according to text-matching in the controller ATIS.
+    - `suffix` - _Optional_ - Array of Strings - List of logon suffices allowed to extend via mapping (e.g. `APP`). If undefined, all suffices are allowed to extend. **N.B.** Controllers must still match to a `position` defined in this data set before they are allowed to extend.
+    - `maps` - _Optional_ - Object - List of text-matching rules
+      - **Key** - String - Text to be matched in controller ATIS. Must match exactly (case-sensitive) to trigger
+      - **Value** - String _or_ Array - `position` `id` (or Array of `position` `id`s) to be activated.
 
 ### Callsigns
 Parameters to be used when auto-creating callsigns for undefined airport positions. This section allows freedom to differentiate between e.g. AFIS and ATC towers or Apron and Ground controllers, without defining them explicitly.
