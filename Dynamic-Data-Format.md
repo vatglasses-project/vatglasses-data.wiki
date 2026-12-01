@@ -87,7 +87,7 @@ Controls the circumstances under which the controller acting as one `position` c
     - `"override"` - Extend in the VATJPN style. The extending controller declares the ID and frequency of the extended positions in their controller ATIS. They also have the option to declare their own primary frequency, instead. Positions declared with any other frequency are ignored.
   - `maps` - Array of Objects - Allows manual extensions according to text-matching in the controller ATIS.
     - `suffix` - _Optional_ - Array of Strings - List of logon suffices allowed to extend via mapping (e.g. `APP`). If undefined, all suffices are allowed to extend. **N.B.** Controllers must still match to a `position` defined in this data set before they are allowed to extend.
-    - `maps` - _Optional_ - Object - List of text-matching rules
+    - `map` - _Optional_ - Object - List of text-matching rules
       - **Key** - String - Text to be matched in controller ATIS. Must match exactly (case-sensitive) to trigger
       - **Value** - String _or_ Array - `position` `id` (or Array of `position` `id`s) to be activated.
 
