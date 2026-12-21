@@ -2,9 +2,6 @@ Data is stored in a JSON file. Generally, you should aim for one vACC per file. 
 
 Files should be formatted in accordance with the following schema:
 
-### Bounds
-Deprecated.
-
 ### Airspace
 List of all possible ATC sectors. Sectors will always be visible unless deactivated by a time or runway restriction. It is possible to make a sector invisible without removing it by assigning it to a non-existent runway, but this is not recommended except for testing purposes. Each ATC sector is formed of sub-sectors; these must be uniform blocks with consistent lateral boundaries at all levels. Sub-sectors can then be combined to create more complex shapes.
 
@@ -72,7 +69,7 @@ List of all possible airports. An airport must be defined here before it can be 
   - `callsign` - String - Airport voice callsign (paired with position voice callsigns in `callsigns` entries to generate generic callsigns where `positions` does not contain a valid entry.)
   - `coord` - _Optional_ Array of Decimals - Coordinate pairs (signed decimal degrees).
   - `runways` - _Optional_ Array of Strings - Possible runway configurations. Only define runways if this airport's runway configuration affects airspace structure.
-  - `default` - _Optional_ Boolean (assumed `true` if omitted) - Auto-assign the default APP/DEP controllers (above TWR) for this airport (DEP > F_APP > APP > `topdown`).
+  - `default` - _Optional_ Boolean (assumed `true` if omitted) - Auto-assign the default APP/DEP controllers (above TWR) for this airport (DEP > F_APP/D_APP/A_APP > APP > `topdown`).
   - `topdown` - _Optional_ Array of Strings - ID of owning positions (Above TWR, in descending order of priority) in top-level `positions` array.
     - Positions from other data sets can be referenced in the format `country/position`, where `position` is defined in `country.json`.
   - `major` - _Optional_ String - ID of another `airports` entry in this file, whose ownership order (above TWR) should be followed if this airport's ownership order is exhausted. Several airports can be chained into a hierarchy in this fashion.
