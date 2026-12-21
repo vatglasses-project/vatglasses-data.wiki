@@ -16,7 +16,7 @@ List of all controlled sectors and their ownership hierarchies.
 List of all controlled airports and their ownership hierarchies.
 
 `airports` - Object of Objects (Key - String - ICAO code of airport)
-  - `default` - _Optional_ Boolean (assumed `true` if omitted) - Auto-assign the default APP/DEP controllers (above TWR) for this airport (DEP > F_APP > APP).
+  - `default` - _Optional_ Boolean (assumed `true` if omitted) - Auto-assign the default APP/DEP controllers (above TWR) for this airport (DEP > F_APP/D_APP/A_APP > APP).
   - `topdown` - _Optional_ Array of Strings - ID of owning positions (Above TWR, in descending order of priority) in top-level `positions` array.
     - Positions from other data sets can be referenced in the format `country/position`, where `position` is defined in `country.json`.
   - `sector` - _Optional_ String - ID of owning sector. That sector's owning position will also own this airport.
